@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+spam.csv/
+SMSSpamCollection
+confusion_matrix.png
